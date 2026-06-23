@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>괴도 X의 편지</title>
+    <style>
+        body {
+            font-family: 'Apple SD Gothic Neo', 'Pretendard', sans-serif;
+            background-color: #1a1a1a;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .container {
+            padding: 30px 20px;
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #34db98;
+            margin-bottom: 30px;
+            font-size: 24px;
+            text-shadow: 0 0 10px rgba(52, 219, 152, 0.4);
+        }
+
+        .message-box {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 5px solid #f1c40f;
+            padding: 30px 20px;
+            text-align: left;
+            border-radius: 4px;
+            color: #ecf0f1;
+        }
+
+        /* 세로드립 라인을 완벽하게 지켜주는 마법의 CSS */
+        .acrostic {
+            font-size: 17px;
+            line-height: 1.8;
+            padding-left: 1.2em; /* 전체 문장을 안쪽으로 살짝 밀어 넣고 */
+            text-indent: -1.2em; /* 첫 글자만 다시 맨 왼쪽으로 튀어나오게 당김 */
+            margin-bottom: 18px; /* 각 문장 사이의 간격 */
+            word-break: keep-all; /* 단어가 중간에 어색하게 끊기지 않도록 설정 */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>[새로운 단서 발견]</h2>
+        
+        <div class="message-box">
+            <div style="margin-bottom: 25px; font-size: 16px;">🕵️‍♂️ <strong>[괴도 X의 메시지]</strong></div>
+            
+            <div class="acrostic">서서히 너희도 배가 고파질 시간이지? 나도 배가 너무 고파 제일 가까운 레스토랑에서</div>
+            <div class="acrostic">가장 맛있는 고기를 썰며 여유를 즐기고 있다.</div>
+            <div class="acrostic">앤틱한 분위기 속에서 즐기는 만찬이라니.</div>
+            <div class="acrostic">쿡 찌르면 흘러내리는 반숙 노른자까지 완벽하군!</div>
+        </div>
+    </div>
+
+</body>
+</html>
